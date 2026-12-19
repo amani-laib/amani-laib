@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, its amani
 
-<!--
-**amani-laib/amani-laib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year computer science student from Algeria.
+I'm learning poo,algorithms,computer architecture...., and I want to get into web development, and creating websites
+I'm also starting to look for freelance work.
 
-Here are some ideas to get you started:
+# What I work with
+- c/c++ , poo(java)
+- Python(i'm learning)
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# What I can help with
+- small projects in c/c++ poo(java) 
+
+# Currently
+- Learning [python / websites / ...]
+-want to build first website for my self
+# Contact
+- Email: amaniwrk1@gmail.com
+
+
+
